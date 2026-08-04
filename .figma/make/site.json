@@ -1,0 +1,10 @@
+{
+  "description": "Transform Markdown files into interactive user interfaces, enabling developers and content creators to easily visualize and share their content.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
